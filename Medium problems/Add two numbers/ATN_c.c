@@ -5,10 +5,10 @@ struct ListNode* create(int data) {
     if(newNode == NULL) { //checking if aloocation succeded
         return NULL;
     }
-    newNode->val = data;
-    newNode->next = NULL;
+    newNode->val = data; //Assigning data in data field 
+    newNode->next = NULL; // Assigning NULL initially as next pointer
     
-    return newNode; 
+    return newNode; //returning pointer to the created node
 }
  
 struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2) {
@@ -36,13 +36,13 @@ struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2) {
         sum = 0;
       
         if(temp == NULL) { // first node creation
-            temp = create(firstDigit);
-            result = temp; // storing head to return 
+            temp = create(firstDigit); // temp pointes to first node
+            result = temp; // storing head to return of first node
             if(temp == NULL) return NULL;
         } else {
           // linking other nodea with first node
-            temp->next = create(firstDigit);
-            temp = temp->next;
+            temp->next = create(firstDigit); // next of original list stores new created node
+            temp = temp->next; // temp now points to new node
         }
         
     }
