@@ -1,4 +1,6 @@
 # Leetcode-problems
+    These codes can be copied and directly pasted on the selected langauge for verifying on leetcode page
+    
 
 ## Leetcode problem solving and documentations
 
